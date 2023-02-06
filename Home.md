@@ -1,6 +1,6 @@
 # Welcome to the GameResultsGenerator wiki!
 
-General information in this wiki is provided courtesy of volunteered hours and may contain a significant of regurgitated material found from online casino providers. No copyright claims are made as to the authorship or production of this material except in instances where humor has been included for your personal entertainment. VOID WHERE PROHIBITED.
+General information in this wiki is provided courtesy of volunteered hours and may contain a significant amount of regurgitated material found from online casino providers. No copyright claims are made as to the authorship or production of this material except in instances where humor has been included for your personal entertainment. VOID WHERE PROHIBITED. No purchase necessary to read and enjoy this undervalued collection of esoteric knowledge and ~power~ wealth.
 
 ## History
 
