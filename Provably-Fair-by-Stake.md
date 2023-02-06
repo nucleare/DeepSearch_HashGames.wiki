@@ -65,6 +65,7 @@ During registration, a client seed is created for you by your browser, to ensure
 
 You can do this via the fairness modal.
 
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Stake#solving-the-trust-issue-with-online-gambling)
 ### Nonce
 
 The nonce is simply a number that increments as every new bet is made. Due to the nature of the SHA256 cryptographic function, this creates a completely new result each time, without having to generate a new client seed and server seed.
@@ -99,7 +100,7 @@ The cursor starts as 0 and gets increased by 1 every time the 32 bytes are retur
 * Roulette
 * Diamonds
 
-
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Stake#solving-the-trust-issue-with-online-gambling)
 ***
 
 ## Conversion
@@ -148,7 +149,7 @@ As an example, in video poker, there is at first 52 cards available in the compl
 
 With regards to Mines and Keno, this is simply a matter of implementing the same process as explained with video poker but changing that to tiles or locations on the board or grid, ensuring that each game event generated, hasn’t already been done so beforehand in the chain of results.
 
-
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Stake#solving-the-trust-issue-with-online-gambling)
 ***
 
 ## Game Events
@@ -178,6 +179,8 @@ const card = CARDS[Math.floor(float * 52)];
 ```
 
 The only differentiating factor involved with these games is that with Hilo and Blackjack there is a curser of 13 to generate 52 possible game events for cases where a large amount of cards are required to be dealt to the player, whereas when it comes to Baccarat we only ever need 6 game events generated to cover the most amount of playable cards possible.
+
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Stake#solving-the-trust-issue-with-online-gambling)
 
 ### Diamond Poker
 
@@ -219,6 +222,7 @@ In our version of dice, we cover a possible roll spread of 00.00 to 100.00, whic
 const roll = (float * 10001) / 100;
 
 ```
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Stake#solving-the-trust-issue-with-online-gambling)
 
 ### Limbo
 
@@ -268,6 +272,8 @@ const POCKETS = [
 const pocket = POCKETS[Math.floor(float * 37)];
 
 ```
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Stake#solving-the-trust-issue-with-online-gambling)
+
 
 ### Keno
 
@@ -408,6 +414,7 @@ const PAYOUTS = {
 // Game event translation
 const spin = PAYOUTS[segments][risk][float * segments];
 ```
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Stake#solving-the-trust-issue-with-online-gambling)
 
 
 ### Crash
@@ -439,6 +446,8 @@ We use weighted random sampling to assign each float to its corresponding tile, 
 
 Special spins are slightly different. For a start only 12 floats are taken from your hash, as the outer reels are disabled. Between each special spin, any samurai symbols stay in place for the remainder of the game, with the result being the final count of samurais. This means that if you were to have for example 1 samurai stick in the first spin - we'd technically only need 11 floats for the subsequent spin. For the sake of simplicity in the probably fair model, we just generate 12 floats every time, and if the float that was allocated for a tile has a stuck samurai from a previous spin, then that float is not used at all.
 
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Stake#solving-the-trust-issue-with-online-gambling)
+
 
 ### Dragon Tower
 
@@ -462,7 +471,7 @@ const LEVEL_MAP = {
 
 The fisher-yates shuffle implementation is utilised to prevent duplicate eggs on a row.
 
-
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Stake#solving-the-trust-issue-with-online-gambling)
 ***
 
 # Links
