@@ -2,7 +2,7 @@
 
 General information in this wiki is provided courtesy of volunteered hours and may contain a significant of regurgitated material found from online casino providers. No copyright claims are made as to the authorship or production of this material except in instances where humor has been included for your personal entertainment. VOID WHERE PROHIBITED.
 
-## # History
+## History
 
 This project came about in response to numerous theories and ideas shared among a small group of individuals (sometimes referred to as "_degens_") who believed that regardless of statistical infeasibility or what public perception may tell them, there was more often moments of accurate predictions and infallible result-calling that most assuredly there would be a scientific or mathematical method of not necessarily proving it, but actualizing it's understanding and proving its existence in order to harness it's power would be the holy grail of online casino player advantages. Hence, this is the nothing more thank folk lore and fairytale.
 
@@ -11,9 +11,9 @@ Learn About Something More Useful Below.
 # Provably Fair
 How do you prove an online casino is being fair? By ensuring they're not manipulating the outcomes of their game such that you're set up to lose when you bet more or only win when you bet small. Still, there are many out there who are convinced otherwise, but with provably fair, game outcomes are conceptually speaking, pre-determined. So how you play and when you lose, isn't affected by how much you bet or play, as any experience otherwise when playing at a legitimate online casino is merely just coincidence. 
 
-* Provably Fair as explained by [Stake.com](https://stake.com/provably-fair/?c=guestpass) and [Stake.US](https://stake.us/?c=Github)
-* Provably Fair as explained by [BC.Game](https://bc.game/i-5r54hpin-n/)
-* Provably Fair as explained by [Wolf.bet](https://wolf.bet?c=talk2them)
+* [Provably Fair](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Stake) as explained by [Stake.com](https://stake.com/provably-fair/?c=guestpass) and [Stake.US](https://stake.us/?c=Github)
+* [Provably Fair by BC.Games](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-BC.Game) as explained by [BC.Game](https://bc.game/i-5r54hpin-n/)
+* [Provably Fair](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Wolf.Bet) as explained by [Wolf.bet](https://wolf.bet?c=talk2them)
 
 ### 3rd Party Verifiers
  - Stake.com : [https://www.provablyfair.me/casino/stake-verifier/](https://www.provablyfair.me/casino/stake-verifier/)
