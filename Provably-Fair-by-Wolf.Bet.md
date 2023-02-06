@@ -1,6 +1,6 @@
 ## Fairness
 
-Wolf.bet uses a cryptographic provably fair algorithm which allows users to check and analyze the legitimacy of every bet and confirm they are not manipulated. Our random numbers are generated through the use of two seeds (a server seed and a client seed) and nonce number.
+[Wolf.bet](https://wolf.bet?c=githubj)  uses a cryptographic provably fair algorithm which allows users to check and analyze the legitimacy of every bet and confirm they are not manipulated. Our random numbers are generated through the use of two seeds (a server seed and a client seed) and nonce number.
 
 ## Server seed
 
@@ -18,7 +18,7 @@ The nonce is simply a number that increments every new bet and it is reset back 
 
 ## Dice
 
-To create a roll number, Wolf.bet uses a multi-step process to create a roll number 0-99.99. Both client and server seeds and a nonce are combined with hmac-sha256(serverSeed, clientSeed_nonce) which will generate a hex string.
+To create a roll number, [Wolf.bet](https://wolf.bet?c=githubj) uses a multi-step process to create a roll number 0-99.99. Both client and server seeds and a nonce are combined with hmac-sha256(serverSeed, clientSeed_nonce) which will generate a hex string.
 
 The nonce is the # of rolls you made with the current seed pair. First five characters are taken from the hex string to create a roll number that is 0-1,048,575. If the roll number is over 999,999, the process is repeated with the next five characters skipping the previous set. This is done until a number less than 1,000,000 is achieved.
 
@@ -48,7 +48,7 @@ Example: [https://jsfiddle.net/diceVerify/](https://jsfiddle.net/suchijs/5yrj0Ls
 
 ## Limbo
 
-To create a bet result, Wolf.bet uses a multi-step process. Both client and server seeds and a nonce are combined with hmac-sha256(serverSeed, clientSeed_nonce_0) which will generate a hex string.
+To create a bet result, [Wolf.bet](https://wolf.bet?c=githubj) uses a multi-step process. Both client and server seeds and a nonce are combined with hmac-sha256(serverSeed, clientSeed_nonce_0) which will generate a hex string.
 
 The nonce is the # of every bet you made with the current seed pair. First eight characters are taken from the hex string to create a sum number that is 0-1. Then sum is multiplied by maximum possible multiplier to create float number which is normalized. Normalized float is multiplied by the house edge. Then, in order to generate a game event that has probability distribution, we divide the maximum possible multiplier by the result of the first step to create the crash point.
 
@@ -88,7 +88,7 @@ Example: [https://jsfiddle.net/limboVerify/](https://jsfiddle.net/suchijs/to75pg
 
 ## Hilo (High Low)
 
-To generate series of cards, Wolf.bet uses a multi-step process to draw randomized cards stream. Both client and server seeds with a nonce and subnonce are combined with hmac-sha256(serverSeed, clientSeed_nonce_subNonce) which will generate a hex string.
+To generate series of cards, [Wolf.bet](https://wolf.bet?c=githubj) uses a multi-step process to draw randomized cards stream. Both client and server seeds with a nonce and subnonce are combined with hmac-sha256(serverSeed, clientSeed_nonce_subNonce) which will generate a hex string.
 
 The nonce is the # of every bet you made with the current seed pair. Subnocne is number which represents the position of the card in the stream. First eight characters are taken from the hex string to create a sum number that is 0-1. Then sum is multiplied by number of cards in tile, which is 52. Result rounded with floor function indicates card position from cards array.
 
@@ -117,3 +117,5 @@ Example: [https://jsfiddle.net/hiloVerify/](https://jsfiddle.net/suchijs/apmw5qk
 
 [Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Wolf.Bet#fairness)
 ***
+
+_Note from nucleare: [Wolf.bet](https://wolf.bet?c=githubj) is certainly one of the smaller casinos in terms of what they have to offer for in-house games in terms of variety, with only 3 games utilizing their provably fair algorithm. But, there is some features that they have which may prove useful for some that none of the others come even close to offering. In case you may be wondering why it's been included in our repository selection._
