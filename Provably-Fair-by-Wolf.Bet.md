@@ -14,6 +14,10 @@ The client seed is used to ensure the player also has influence on the randomnes
 
 The nonce is simply a number that increments every new bet and it is reset back while the server seed is changed. This value allows to create a completely new result each time, without having to generate a new client seed and server seed.
 
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Wolf.Bet#fairness)
+***
+
+
 # Implementation
 
 ## Dice
@@ -118,4 +122,4 @@ Example: [https://jsfiddle.net/hiloVerify/](https://jsfiddle.net/suchijs/apmw5qk
 [Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-Wolf.Bet#fairness)
 ***
 
-_Note from nucleare: [Wolf.bet](https://wolf.bet?c=githubj) is certainly one of the smaller casinos in terms of what they have to offer for in-house games in terms of variety, with only 3 games utilizing their provably fair algorithm. But, there is some features that they have which may prove useful for some that none of the others come even close to offering. In case you may be wondering why it's been included in our repository selection._
+_Note from nucleare: [Wolf.bet](https://wolf.bet?c=githubj) is certainly one of the smaller casinos in terms of what they have to offer for in-house considering there's only 3 games utilizing their provably fair algorithm. But, for reasons left unsaid, there are some features that they have to offer which none of the bigger brand casinos seem to offer. In any case, hopefully this answers anyone's question who may be wondering, "That's it?"_
