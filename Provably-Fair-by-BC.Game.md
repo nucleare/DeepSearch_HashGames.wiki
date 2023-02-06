@@ -22,7 +22,7 @@ That’s it! You can now be sure that all your future bets will be random. Howev
 
 If you’d like to know how to verify the fairness of your bets, be sure to check out the next post titled, [“How To Verify Fairness.”](https://blog.bc.game/ghost/#/editor/post/5f0c6145a1d6f27fa94d4046)
 
-
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-BC.Game#the-non-techie-explanation)
 ***
 
 # Crash by BC.Game
@@ -62,7 +62,7 @@ When the 13-bit hash value is 8000000000000 = 1.98, 0xb000000000 = 3.168, 0xc000
 
 When the 13-bit hash value is f000000000000 = 15.84, ff00000000000 = 253.44, fff000000
 
-
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-BC.Game#the-non-techie-explanation)
 ***
 
 # Mines by BC.Games
@@ -114,6 +114,7 @@ function main (serverSeed, clientSeed, nonce) {
 // main("server seed", "client seed", "nonce");
 ```
 
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-BC.Game#the-non-techie-explanation)
 ***
 
 # Limbo By BC.Games
@@ -144,7 +145,7 @@ Good luck!
 
 [Limbo Verifier](https://bcgame-project.github.io/verify/limbo.html)
 
-
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-BC.Game#the-non-techie-explanation)
 ***
 
 # Dice By BC.Game
@@ -165,7 +166,7 @@ Good luck!
 
 [Dice Game Verifier](https://bcgame-project.github.io/verify/classicdice.html)
 
-
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-BC.Game#the-non-techie-explanation)
 ***
 
 # Hash Dice by BC.Game
@@ -206,7 +207,7 @@ Please also check our online bet[verify](https://bcgame-project.github.io/verify
 
 Tip: A new seed must be set to verify the previous data (the server seed is encrypted).
 
-
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-BC.Game#the-non-techie-explanation)
 ***
 
 # Plinko by BC.Game
@@ -228,7 +229,7 @@ Note: A new seed must be set to verify the previous data (the server seed is enc
 
 [Plinko Verifier](https://bcgame-project.github.io/verify/plinko.html)
 
-
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-BC.Game#the-non-techie-explanation)
 ***
 
 # Ultimate Dice by BC.Game
@@ -249,3 +250,4 @@ We put our "cards on the table."
 Good luck!
 [Ultimate Dice Verify](https://bcgame-project.github.io/verify/ultimatedice.html)
 
+[Back to top](https://github.com/nucleare/GameResultsGenerator/wiki/Provably-Fair-by-BC.Game#the-non-techie-explanation)
